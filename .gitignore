@@ -1,17 +1,18 @@
-# Build products
+.devcontainer
 /build/
-/benchmark
-/benchmark-clang
-/benchmark_*
-/benchmarks/generated/layout_bins/
-/e*_phase_meta*
+/.bench-build/
+/results/
+/tools/ipnsort_compare/deps/
+/tools/ipnsort_compare/results/
+/tools/ipnsort_compare/target/
+/research/visualization/output/
 *.o
-*.clang.o
 *.out
 *.exe
 
-# Ephemeral benchmark output
-/results/
+/benchmarks/results/*
+!/benchmarks/results/reference/
+!/benchmarks/results/reference/**
 
-# Other
-/tests/
+__pycache__/
+*.pyc

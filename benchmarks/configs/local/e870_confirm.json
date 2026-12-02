@@ -1,0 +1,17 @@
+{
+  "algorithms": [
+    {"name":"std-sort","header":"algorithm","call":"std::sort","baseline":true},
+    {"name":"allocating","header":"jessesort/sort.h","call":"jessesort::sort"}
+  ],
+  "rows": [
+    {"suite":"canonical","input":"Random","n":10000},
+    {"suite":"canonical","input":"Random","n":100000},
+    {"suite":"ood","input":"SortedNoise1","n":100000},
+    {"suite":"ood","input":"ReverseNoise1","n":100000},
+    {"suite":"ood","input":"SortedNoise2","n":100000},
+    {"suite":"ood","input":"ReverseNoise2","n":100000},
+    {"suite":"canonical","input":"SortedNoise5","n":100000},
+    {"suite":"ood","input":"ReverseNoise5","n":100000}
+  ],
+  "executions": 100
+}

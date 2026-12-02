@@ -1,0 +1,383 @@
+{
+  "algorithms": [
+    {
+      "name": "std-sort",
+      "header": "algorithm",
+      "call": "std::sort",
+      "baseline": true
+    },
+    {
+      "name": "allocating",
+      "header": "jessesort/sort.h",
+      "call": "jessesort::sort"
+    },
+    {
+      "name": "bounded-noalloc",
+      "header": "jessesort/sort.h",
+      "call": "jessesort::noalloc::sort_bounded"
+    },
+    {
+      "name": "inplace-noalloc",
+      "header": "jessesort/sort.h",
+      "call": "jessesort::sort_inplace_noalloc"
+    },
+    {
+      "name": "stable",
+      "header": "jessesort/stable_sort.h",
+      "call": "jessesort::stable_sort"
+    }
+  ],
+  "rows": [
+    {
+      "suite": "canonical",
+      "input": "Random",
+      "n": 10000
+    },
+    {
+      "suite": "canonical",
+      "input": "Sorted",
+      "n": 10000
+    },
+    {
+      "suite": "canonical",
+      "input": "Reverse",
+      "n": 10000
+    },
+    {
+      "suite": "canonical",
+      "input": "SortedNoise5",
+      "n": 10000
+    },
+    {
+      "suite": "canonical",
+      "input": "RandomCardinalityK25",
+      "n": 10000
+    },
+    {
+      "suite": "canonical",
+      "input": "Diverging",
+      "n": 10000
+    },
+    {
+      "suite": "canonical",
+      "input": "Sawtooth1000",
+      "n": 10000
+    },
+    {
+      "suite": "canonical",
+      "input": "MixedDirectionRuns",
+      "n": 10000
+    },
+    {
+      "suite": "canonical",
+      "input": "OrganPipe",
+      "n": 10000
+    },
+    {
+      "suite": "canonical",
+      "input": "Rotated",
+      "n": 10000
+    },
+    {
+      "suite": "canonical",
+      "input": "Random",
+      "n": 100000
+    },
+    {
+      "suite": "canonical",
+      "input": "Sorted",
+      "n": 100000
+    },
+    {
+      "suite": "canonical",
+      "input": "Reverse",
+      "n": 100000
+    },
+    {
+      "suite": "canonical",
+      "input": "SortedNoise5",
+      "n": 100000
+    },
+    {
+      "suite": "canonical",
+      "input": "RandomCardinalityK25",
+      "n": 100000
+    },
+    {
+      "suite": "canonical",
+      "input": "Diverging",
+      "n": 100000
+    },
+    {
+      "suite": "canonical",
+      "input": "Sawtooth1000",
+      "n": 100000
+    },
+    {
+      "suite": "canonical",
+      "input": "MixedDirectionRuns",
+      "n": 100000
+    },
+    {
+      "suite": "canonical",
+      "input": "OrganPipe",
+      "n": 100000
+    },
+    {
+      "suite": "canonical",
+      "input": "Rotated",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "AllEqual",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "AlternatingDirectionRuns",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "AlternatingWithJitter",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "BlockShuffle16",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "BlockShuffle64",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "BlockShuffle256",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "BlockShuffle1024",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "BlockSorted",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "ChunkEntropyMixture",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "ClusteredDuplicates",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "Converging",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "DiscontinuousAffinePhases",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "DuplicateRunMosaic",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "InterleavedLanes",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "LocalizedAlternatingBursts",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "MixedPhase3",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "MixedPhase10",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "MonotoneBurstNoise",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "MultiTurnAffine",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "NoisyAffinePhases",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "OffsetRotationRamp",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "OverlappingSortedBlocks",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "PeriodicPerturbed",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "PlateauStaircase",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "RandomCardinalityK2",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "RandomCardinalityK5",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "RandomCardinalityK50",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "RandomCardinalityK256",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "RandomThenSorted",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "RandomWalk",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "ReverseNoise1",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "ReverseNoise2",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "ReverseNoise5",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "ReverseNoise10",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "ReverseNoise20",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "ReverseNoise50",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "ReverseSawtooth25",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "ReverseSawtooth1000",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "Sawtooth25",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "SortedNoise1",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "SortedNoise2",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "SortedNoise10",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "SortedNoise20",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "SortedNoise50",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "SortedThenRandom",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "SparseInversionPatches",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "StickyRandomWalk",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "UnevenRunMosaic",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "WarpedBitonic",
+      "n": 100000
+    },
+    {
+      "suite": "ood",
+      "input": "WindowShuffle",
+      "n": 100000
+    }
+  ],
+  "executions": 100
+}
